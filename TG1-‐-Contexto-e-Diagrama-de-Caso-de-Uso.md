@@ -1,0 +1,1 @@
+![Diagrama de caso de uso.](file:///C:/Users/gabri/Downloads/TG1.pdf)
