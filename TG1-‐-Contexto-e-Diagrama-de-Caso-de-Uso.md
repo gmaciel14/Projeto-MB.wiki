@@ -1,1 +1,2 @@
-![Diagrama de caso de uso.](file:///C:/Users/gabri/Downloads/TG1.pdf)
+Diagrama de Caso de Uso.
+file:///C:/Users/gabri/Downloads/TG1.pdf
